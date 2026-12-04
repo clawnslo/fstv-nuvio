@@ -1,4 +1,4 @@
-FROM node:18-alpine
+FROM node:22-alpine
 WORKDIR /app
 ENV PUPPETEER_SKIP_DOWNLOAD=true
 ENV PORT=7777
